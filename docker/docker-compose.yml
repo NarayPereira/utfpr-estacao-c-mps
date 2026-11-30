@@ -1,0 +1,27 @@
+
+name: estacao-c
+
+services:
+  nodered:
+    image: nodered/node-red:latest
+    container_name: estacao-c-nodered
+    restart: unless-stopped
+
+    ports:
+      - "127.0.0.1:1885:1880"
+
+    environment:
+      - TZ=America/Sao_Paulo
+
+    volumes:
+      - estacao_c_nodered_data:/data
+
+    networks:
+      - estacao_c_rede
+
+volumes:
+  estacao_c_nodered_data:
+
+networks:
+  estacao_c_rede:
+    driver: bridge
