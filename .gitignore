@@ -1,0 +1,13 @@
+*.opt
+*.bootinfo
+*.bootinfo_guids
+*.compileinfo
+*.precompilecache
+*.~u
+*.log
+.env
+.env.*
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+node_modules/
